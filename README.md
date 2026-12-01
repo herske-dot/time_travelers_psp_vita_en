@@ -43,7 +43,7 @@ A few strings exist only on the PSP and have no English in the 3DS script. The m
 
 ## Special thanks
 
-A huge thank you to the Time Travelers Translation team, not only for the translation itself, but also for their invaluable help on Discord. Onepiecefreak answered questions, explained how the game and their tools work, and gave great tips and pointers. This port would not exist without them and their work. Go check their site and support them: [Fan Translators International - Time Travelers Project Page]https://fantranslators.info/projects/time-travelers/
+A huge thank you to the Time Travelers Translation team, not only for the translation itself, but also for their invaluable help on Discord. Onepiecefreak answered questions, explained how the game and their tools work, and gave great tips and pointers. This port would not exist without them and their work. Go check their site and support them at [Fan Translators International - Time Travelers Project Page](https://fantranslators.info/projects/time-travelers)
 
 Also used:
 - [Korean Time Travelers patch](https://github.com/snake7594/time-travelers-korean-patch) by snake7594, as the reference for the PSP formats and movie muxing
