@@ -50,4 +50,10 @@ Also used:
 - LibKirk from [PPSSPP](https://github.com/hrydgard/ppsspp)
 - [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed) by Christian Robertson (Apache License 2.0), the same font the 3DS translation uses
 
+## AI tooling and assistance
+
+This port was made with use of AI tools.
+
+The translation itself is **not** AI-made. It is the Time Travelers Translation team's human translation, used as written. Every translated graphic and movie was reviewed and approved by a human before it went into the patch.
+
 Time Travelers is © Level-5. This is an unofficial fan project and is not affiliated with Level-5.
