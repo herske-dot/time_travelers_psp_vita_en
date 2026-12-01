@@ -35,8 +35,15 @@ Work in progress. No patch has been released yet.
 
 ## Credits
 
-**Translation: [Time Travelers Translation](https://github.com/Time-Travelers-Translation).** The English script, the translated graphics and the movie captions come from their fan translation of the 3DS version. Their [documentation](https://github.com/Time-Travelers-Translation/Documentation) and tools also served as the reference for the text mapping and the font. If you enjoy this patch, the thanks belong to them.
+**Translation: [Time Travelers Translation](https://github.com/Time-Travelers-Translation).** The English script, the translated graphics and the movie captions come from their fan translation of the 3DS version. If you enjoy this patch, the thanks belong to them.
 
+**Movies.** The English movies are built on the team's Adobe After Effects project files, which they published with their [documentation](https://github.com/Time-Travelers-Translation/Documentation#movie-editing). Their templates gave the exact titles, fonts, layout and animation timing of every translated movie. The English captions in the trailers, the TIP videos and the opening title cards were rendered from those projects and placed over the PSP footage. Without their work files, the movies could not look like this.
+
+A few strings exist only on the PSP and have no English in the 3DS script. The most notable are nine subtitles in the opening movie. Their English was written for this port.
+
+## Special thanks
+
+A huge thank you to the Time Travelers Translation team, not only for the translation itself, but also for their invaluable help on Discord. Onepiecefreak answered questions, explained how the game and their tools work, and gave great tips and pointers. This port would not exist without them and their work. Go check their site and support them: https://fantranslators.info/projects/time-travelers/
 
 Also used:
 - [Korean Time Travelers patch](https://github.com/snake7594/time-travelers-korean-patch) by snake7594, as the reference for the PSP formats and movie muxing
